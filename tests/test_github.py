@@ -3,7 +3,7 @@ import json
 import unittest
 import urllib.error
 
-from firstbad.github import GitHubClient, GitHubError, resolve_workflow
+from whobroke.github import GitHubClient, GitHubError, resolve_workflow
 
 
 class FakeResponse:

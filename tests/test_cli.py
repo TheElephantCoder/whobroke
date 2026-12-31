@@ -5,8 +5,8 @@ import os
 import unittest
 from unittest import mock
 
-from firstbad import cli
-from firstbad.github import GitHubError
+from whobroke import cli
+from whobroke.github import GitHubError
 from tests.fixtures import make_compare, make_run, sha
 
 

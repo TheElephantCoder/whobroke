@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to firstbad are documented here.
+All notable changes to whobroke are documented here.
 
 The format follows Keep a Changelog, and the project uses
 semantic versioning once it reaches 1.0. Before that, minor

@@ -1,4 +1,4 @@
-# Contributing to firstbad
+# Contributing to whobroke
 
 Thanks for looking. This is a small, early project, so the bar is
 simple: keep it small, keep it working, keep it honest.
@@ -9,8 +9,8 @@ Python 3.10 or newer. There are no runtime dependencies and the
 project intends to stay that way: standard library only.
 
 ```sh
-git clone https://github.com/TheElephantCoder/firstbad.git
-cd firstbad
+git clone https://github.com/TheElephantCoder/whobroke.git
+cd whobroke
 python3 -m pip install -e .
 ```
 
@@ -33,13 +33,13 @@ exactly.
 
 ## Code layout
 
-- `src/firstbad/analysis.py`: pure functions over plain
+- `src/whobroke/analysis.py`: pure functions over plain
   dictionaries. Boundary detection, flaky detection, suspect
   ranking, bisect script generation, report rendering. No network,
   no filesystem, no environment access.
-- `src/firstbad/github.py`: the minimal GitHub REST client. This
+- `src/whobroke/github.py`: the minimal GitHub REST client. This
   is the only module that talks to the network.
-- `src/firstbad/cli.py`: argument parsing and wiring the two
+- `src/whobroke/cli.py`: argument parsing and wiring the two
   together.
 
 New analysis logic belongs in `analysis.py` with tests. New API
@@ -49,7 +49,7 @@ calls belong in `github.py`.
 
 - Standard library only. No new dependencies, runtime or test.
 - Never print, log, or include the `GITHUB_TOKEN` value in errors.
-- Read-only API usage. firstbad must never mutate anything on
+- Read-only API usage. whobroke must never mutate anything on
   GitHub.
 - Heuristics must stay transparent. If you change suspect scoring,
   update the README numbers and say why in the pull request.

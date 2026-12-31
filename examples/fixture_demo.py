@@ -1,4 +1,4 @@
-"""Print a sample firstbad report from fixture data. No network.
+"""Print a sample whobroke report from fixture data. No network.
 
 The repo, commits, and runs below are fictional. This exists so the
 sample output in the README can be reproduced exactly:
@@ -16,7 +16,7 @@ sys.path.insert(
     ),
 )
 
-from firstbad import analysis  # noqa: E402
+from whobroke import analysis  # noqa: E402
 
 
 def run(run_id, sha, conclusion, created_at, message):

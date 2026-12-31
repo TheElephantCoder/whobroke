@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "firstbad"
+name = "whobroke"
 version = "0.1.0"
 description = "CI archaeology: find the last green commit and the first red commit after it from GitHub Actions history"
 readme = "README.md"
@@ -23,7 +23,7 @@ classifiers = [
 ]
 
 [project.scripts]
-firstbad = "firstbad.cli:main"
+whobroke = "whobroke.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

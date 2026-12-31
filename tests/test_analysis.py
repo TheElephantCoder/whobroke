@@ -1,7 +1,7 @@
 import json
 import unittest
 
-from firstbad import analysis
+from whobroke import analysis
 from tests.fixtures import make_compare, make_run, sha
 
 
